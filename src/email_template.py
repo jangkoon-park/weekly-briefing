@@ -4,6 +4,7 @@
 - (월요일) 맨 위 "이번 주 흐름": 큰 방향 3줄 + 분야별 움직임 8줄, 맨 아래 "섹션별 상세 동향" 34줄
 - 목차: 8개 분야 + 건수, 누르면 해당 분야로 이동
 - 기사마다 🇰🇷 국내 / 🌍 세계 표시, 새 글이 없는 섹션은 "새 소식 없음"
+- feeds.yaml groups에 highlight 색이 있는 분야(기본: AI·기술)는 분야 제목·섹션 밑줄·기사 왼쪽 띠·목차를 그 색으로 강조
 - fit_to_size(): HTML이 한도를 넘으면 기사가 가장 많은 섹션부터 한 개씩 줄여서 맞춘다
 """
 import copy
@@ -23,8 +24,9 @@ def _esc(text):
     return html.escape(text or "", quote=True)
 
 
-def _item_html(item, extra):
-    """extra: data/enrich.json의 이 기사 항목 ({title_ko, summary, debate}, 없으면 {})."""
+def _item_html(item, extra, color=None):
+    """extra: data/enrich.json의 이 기사 항목 ({title_ko, summary, debate}, 없으면 {}).
+    color: 강조 분야면 기사 왼쪽에 그 색 띠를 붙인다."""
     meta = [_esc(item.get("source")), _esc(item.get("published", "")[:16])]
     if item.get("meta"):
         meta.append(_esc(item["meta"]))
@@ -36,7 +38,7 @@ def _item_html(item, extra):
         title_ko = None
     flag = FLAG.get(item.get("region"), "")
     out = (
-        f'<li style="margin:0 0 16px">{flag} <a href="{_esc(item["link"])}" style="color:#1a0dab;'
+        f'<li style="margin:0 0 16px{_band(color)}">{flag} <a href="{_esc(item["link"])}" style="color:#1a0dab;'
         f'text-decoration:none;font-weight:600;font-size:18px">{_esc(title_ko or item["title"])}</a>'
     )
     if title_ko:
@@ -47,6 +49,15 @@ def _item_html(item, extra):
         if extra.get(key):
             out += f'<br><span style="color:#333">{_esc(extra[key]).replace(chr(10), "<br>")}</span>'
     return out + "</li>"
+
+
+def _band(color):
+    return f";border-left:4px solid {_esc(color)};padding-left:8px" if color else ""
+
+
+def _highlights(config):
+    """feeds.yaml groups의 {key: highlight 색}."""
+    return {g["key"]: g["highlight"] for g in config.get("groups", []) if g.get("highlight")}
 
 
 def _extra(enrich, item):
@@ -123,28 +134,32 @@ def build_html(briefing, heading, date_label, enrich=None, trend=None, config=No
     enrich = enrich or {}
     config = config or {}
 
+    colors = _highlights(config)
     toc = " · ".join(
-        f'<a href="#g-{_esc(g["key"])}" style="color:#1a0dab">{_esc(g["title"])}</a> '
+        f'<a href="#g-{_esc(g["key"])}" style="color:{_esc(colors.get(g["key"], "#1a0dab"))}'
+        f'{";font-weight:700" if g["key"] in colors else ""}">{_esc(g["title"])}</a> '
         f'{sum(len(c["items"]) for c in g["categories"])}'
         for g in briefing["sections"]
     )
     body_parts = []
     for group in briefing["sections"]:
         anchor = f'g-{_esc(group["key"])}'
+        color = colors.get(group["key"])
+        dark = _esc(color or "#111")
         body_parts.append(
-            f'<h2 id="{anchor}" style="margin:28px 0 0;padding:6px 10px;background:#111;color:#fff;font-size:20px">'
+            f'<h2 id="{anchor}" style="margin:28px 0 0;padding:6px 10px;background:{dark};color:#fff;font-size:20px">'
             f'<a name="{anchor}"></a>{_esc(group["title"])}</h2>'
         )
         for c in group["categories"]:
             if c["items"]:
                 inner = '<ul style="margin:0;padding-left:20px">' + "".join(
-                    _item_html(i, _extra(enrich, i)) for i in c["items"]
+                    _item_html(i, _extra(enrich, i), color) for i in c["items"]
                 ) + "</ul>"
             else:
                 inner = '<div style="color:#999;margin:0 0 8px">새 소식 없음</div>'
             body_parts.append(
-                f'<h3 style="margin:20px 0 8px;font-size:18px;border-bottom:2px solid #111">'
-                f'{_esc(c["name"])} ({len(c["items"])})</h3>{inner}'
+                f'<h3 style="margin:20px 0 8px;font-size:18px;border-bottom:2px solid {dark}'
+                f'{";color:" + dark if color else ""}">{_esc(c["name"])} ({len(c["items"])})</h3>{inner}'
             )
 
     return (

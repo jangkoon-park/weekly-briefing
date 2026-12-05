@@ -48,7 +48,7 @@ groups:
   - {key: thought,    name: "사고·지성", max_items: 3, hours_back: 168}
   - {key: literature, name: "문학",      max_items: 3, hours_back: 336}
   - {key: art,        name: "미술",      max_items: 3, hours_back: 168}
-  - {key: tech,       name: "AI·기술",   max_items: 3, hours_back: 48}
+  - {key: tech,       name: "AI·기술",   max_items: 3, hours_back: 48, highlight: "#1565c0"}   # highlight: 이 분야를 메일에서 이 색으로 강조 (지우면 강조 없음)
   - {key: work,       name: "일",        max_items: 2, hours_back: 168}
   - {key: world,      name: "세상",      max_items: 2, hours_back: 36}
   - {key: economy,    name: "경제·산업", max_items: 2, hours_back: 36}
