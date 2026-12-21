@@ -1,0 +1,1547 @@
+{
+ "areas": {
+  "outer": {
+   "kr": {
+    "text": "대법원장 탄핵 반발이 대학가로 번지고 증시·수출은 반도체를 타고 기록을 세웠다.",
+    "links": [
+     {
+      "title": "고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218002152004"
+     },
+     {
+      "title": "'曺탄핵소추 규탄' 서울대 학생총회 소집·로스쿨 성명(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218133553004"
+     },
+     {
+      "title": "12월 중순 수출 789억달러 역대 최대…절반이 반도체(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261221025951002"
+     }
+    ],
+    "change": "continue",
+    "basis": "세상·경제·산업·생활"
+   },
+   "world": {
+    "text": "이스라엘 새 정부 반대 시위와 AI 칩 규제, 미국 의회의 엡스타인 법이 눈길을 끌었다.",
+    "links": [
+     {
+      "title": "텔아비브 시위에서 경찰 29명 부상…새 이스라엘 정부 반대",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     },
+     {
+      "title": "트럼프 거부권을 의회가 뒤집어 새 엡스타인 파일 법안 확정",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+     }
+    ],
+    "change": "continue",
+    "basis": "세상·경제·산업·생활"
+   }
+  },
+  "techwork": {
+   "kr": {
+    "text": "개인정보 유출이 계속되는 가운데 AI 안전 논란과 클로드 국내 판매 채널이 열렸다.",
+    "links": [
+     {
+      "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148117"
+     },
+     {
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648"
+     },
+     {
+      "title": "삼성SDS·LG CNS·SK AX·메가존, ‘클로드’ 리셀러로",
+      "url": "https://www.dt.co.kr/article/12100744"
+     }
+    ],
+    "change": "continue",
+    "basis": "AI·기술·일"
+   },
+   "world": {
+    "text": "AI 에이전트 도구가 늘고 방화벽 보안 결함 공격과 앤트로픽 연구 제한 논란이 커졌다.",
+    "links": [
+     {
+      "title": "시스코, 방화벽 최고 위험도 결함 경고…이미 공격에 악용",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+     },
+     {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+     },
+     {
+      "title": "QCon AI 뉴욕 2026 오픈AI 발표: AI가 조직을 바꾸는 방식",
+      "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+     }
+    ],
+    "change": "continue",
+    "basis": "AI·기술·일"
+   }
+  },
+  "mind": {
+   "kr": {
+    "text": "한국화 행사와 미술관 내년 계획이 이어지고 AI의 연구 능력을 시험하는 글이 나왔다.",
+    "links": [
+     {
+      "title": "[현장취재] 한국화의 날 10주년, 제1회 ‘한국화아트페어’ 개막…전통 넘어 세계시장 향한 새 출발",
+      "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106164"
+     },
+     {
+      "title": "서울시립미술관 2027 시즌, ‘공동체’ 화두로 국내외 작가 조명",
+      "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49276"
+     },
+     {
+      "title": "AI 과학자 검증 잇따라...실험은 해도 측정 오류·위험 신호 놓쳐",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665"
+     }
+    ],
+    "change": "continue",
+    "basis": "사고·지성·문학·미술"
+   },
+   "world": {
+    "text": "AI가 수학·과학을 흔든다는 글과 AI 안전 비판, 미술계 연말 결산이 이어졌다.",
+    "links": [
+     {
+      "title": "AI가 수학을 완전히 뒤집어 놓았다",
+      "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     },
+     {
+      "title": "최근 수학 '대발견' 공개 방식, 책임 있는 과학 공개에 못 미친다",
+      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     },
+     {
+      "title": "2026년을 대표하는 박물관 소장품 15점",
+      "url": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/"
+     }
+    ],
+    "change": "continue",
+    "basis": "사고·지성·문학·미술"
+   }
+  }
+ },
+ "groups": {
+  "thought": {
+   "kr": {
+    "text": "AI 소송·규제와 안전 논란이 이어지고 위성 운영 통합이 추진됐다.",
+    "links": [
+     {
+      "title": "미국 4개 주, 미·중 AI 기업 제소...\"안전성 확인까지 개발 중단해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218541"
+     },
+     {
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648"
+     },
+     {
+      "title": "흩어진 위성운영 하나로···우주청, 국가위성 통합운영 추진",
+      "url": "http://www.hellodd.com/news/articleView.html?idxno=114310"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "AI가 수학을 뒤집었다는 글과 AI 통제 평가의 약점을 짚는 글이 늘었다.",
+    "links": [
+     {
+      "title": "AI가 수학을 완전히 뒤집어 놓았다",
+      "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     },
+     {
+      "title": "'통제 평가'는 영 믿기 어렵다",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+     },
+     {
+      "title": "최근 수학 '대발견' 공개 방식, 책임 있는 과학 공개에 못 미친다",
+      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "literature": {
+   "kr": {
+    "text": "윤동주문학대상 수상 소식 하나만 전해졌다.",
+    "links": [
+     {
+      "title": "‘윤동주문학대상’에 용혜원 시인 「푸른 하늘에 시 한 편 써놓고 싶다」 외 9편 선정",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201007"
+     }
+    ],
+    "change": "down"
+   },
+   "world": {
+    "text": "이민 단속과 이란 공습 속 심경, 노동 경험을 다룬 에세이가 이어졌다.",
+    "links": [
+     {
+      "title": "법이 통하지 않는 구역",
+      "url": "https://www.nybooks.com/online/2026/12/17/a-law-free-zone-trump-ice-deportations/"
+     },
+     {
+      "title": "이를 악문 대중",
+      "url": "https://www.nybooks.com/online/2026/12/19/a-public-gritting-its-teeth-orly-noy/"
+     },
+     {
+      "title": "계약 없이는 커피도 없다",
+      "url": "https://www.nybooks.com/online/2026/12/19/no-contract-no-coffee-starbucks-workers-united-boycott/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "art": {
+   "kr": {
+    "text": "한국화아트페어와 미술관 내년 전시 계획, 관람객 기록 소식이 이어졌다.",
+    "links": [
+     {
+      "title": "[현장취재] 한국화의 날 10주년, 제1회 ‘한국화아트페어’ 개막…전통 넘어 세계시장 향한 새 출발",
+      "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106164"
+     },
+     {
+      "title": "서울시립미술관 2027 시즌, ‘공동체’ 화두로 국내외 작가 조명",
+      "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49276"
+     },
+     {
+      "title": "국립현대미술관 올해 관람객 400만명 돌파…개관 이래 최다",
+      "url": "https://www.yna.co.kr/view/AKR20261217106100005"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "박물관 새 관장 소식과 올해의 소장품, 사진 연말 결산이 나왔다.",
+    "links": [
+     {
+      "title": "리중머우, 홍콩고궁문화박물관 새 관장에 선임",
+      "url": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974/"
+     },
+     {
+      "title": "2026년을 대표하는 박물관 소장품 15점",
+      "url": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/"
+     },
+     {
+      "title": "2026년의 시그마: 어떻게 이렇게 계속 해내나",
+      "url": "https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "tech": {
+   "kr": {
+    "text": "개인정보 유출이 줄줄이 터지고 메타 뮤즈 등 AI 비서 경쟁이 계속됐다.",
+    "links": [
+     {
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067"
+     },
+     {
+      "title": "한컴위드, 홈페이지·이메일 백업 서버 해킹... 개인정보 2만6000여건 유출",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148112"
+     },
+     {
+      "title": "메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218553"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "방화벽 결함 공격이 이어지고 앤트로픽 연구 제한을 두고 논쟁이 붙었다.",
+    "links": [
+     {
+      "title": "시스코, 방화벽 최고 위험도 결함 경고…이미 공격에 악용",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+     },
+     {
+      "title": "소닉월, 공격받는 SMA1000 심각한 결함 경고",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+     },
+     {
+      "title": "앤트로픽이 과학의 자유에 가장 큰 위협 중 하나가 되고 있다",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "work": {
+   "kr": {
+    "text": "대형 건설·데이터센터 투자와 LG 계열사 ID 유출, 클로드 판매 채널이 나왔다.",
+    "links": [
+     {
+      "title": "현대차그룹 새만금 투자 본격화… AI 데이터센터 내년 3월 착공 추진",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346191"
+     },
+     {
+      "title": "LG CNS 등 4개 계열사 임직원 ID 유출…개인정보위 신고",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681730"
+     },
+     {
+      "title": "삼성SDS·LG CNS·SK AX·메가존, ‘클로드’ 리셀러로",
+      "url": "https://www.dt.co.kr/article/12100744"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "데이터센터 공사 수주와 건설 AI 활용 소식, 프리랜서 연말 세금 조언이 나왔다.",
+    "links": [
+     {
+      "title": "와비 자율주행 트럭, 크루소 데이터센터 공사에 시멘트 배송",
+      "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/"
+     },
+     {
+      "title": "STO 빌딩 그룹 차기 CEO \"AI가 건설업 성장의 열쇠\"",
+      "url": "https://www.enr.com/articles/64567-incoming-sto-building-group-ceo-paul-drecksel-says-ai-is-key-to-industry-growth"
+     },
+     {
+      "title": "프리랜서 연말 세금 팁: 2026년이 끝나기 전에 할 일",
+      "url": "https://blog.freelancersunion.org/2026/12/15/year-end-tax-tips-for-freelancers-what-to-do-before-2026-ends/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "world": {
+   "kr": {
+    "text": "대법원장 탄핵심판 평의와 대학 학생총회 확산, 한미 정상회담 논란이 겹쳤다.",
+    "links": [
+     {
+      "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261217060000004"
+     },
+     {
+      "title": "'曺탄핵소추 규탄' 서울대 학생총회 소집·로스쿨 성명(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218133553004"
+     },
+     {
+      "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261219012252001"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "러·우 포로 교환과 이스라엘 시위, 미 의회의 엡스타인 법 확정이 전해졌다.",
+    "links": [
+     {
+      "title": "러시아와 우크라이나, 전쟁 중 최대 규모 포로 교환 시작",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "텔아비브 시위에서 경찰 29명 부상…새 이스라엘 정부 반대",
+      "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     },
+     {
+      "title": "트럼프 거부권을 의회가 뒤집어 새 엡스타인 파일 법안 확정",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "economy": {
+   "kr": {
+    "text": "코스피는 5,000선을 지켰고 12월 중순 수출이 반도체로 최대를 기록했다.",
+    "links": [
+     {
+      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261216139551008"
+     },
+     {
+      "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218124951008"
+     },
+     {
+      "title": "12월 중순 수출 789억달러 역대 최대…절반이 반도체(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261221025951002"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "마이크론 호실적과 나이키 부진이 갈렸고 AI 칩 수출 통제가 속도를 냈다.",
+    "links": [
+     {
+      "title": "마이크론, 매출 4배 넘게 늘며 실적 예상 상회…주가는 하락",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+     },
+     {
+      "title": "나이키, 모든 주요 시장 매출 감소로 실적·매출 예상 밑돌아",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+     },
+     {
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "life": {
+   "kr": {
+    "text": "대한항공·아시아나 통합 출범과 일본 방문 한국인 1,000만 명 돌파가 눈에 띄었다.",
+    "links": [
+     {
+      "title": "6년 만에 통합 대한항공 출범…항공시장 재편 본격화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500952"
+     },
+     {
+      "title": "“역사상 처음” 일본 관광 새 역사 쓴 한국인 1,000만 명",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500951"
+     },
+     {
+      "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+      "url": "https://www.yna.co.kr/view/AKR20261221002500075"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "암 혈액검사 승인 논란과 미국 홍역 확산, 영화 어벤져스 흥행이 화제였다.",
+    "links": [
+     {
+      "title": "미국 FDA, 여러 암을 찾는 혈액검사 승인",
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+     },
+     {
+      "title": "조기 암 발견을 약속한 혈액검사, 많은 환자에겐 혼란만 남긴다",
+      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+     },
+     {
+      "title": "어벤져스: 둠스데이 리뷰 – 마블이 추락하며 멀티버스 붕괴",
+      "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+     }
+    ],
+    "change": "continue"
+   }
+  }
+ },
+ "sections": {
+  "ideas": {
+   "kr": null,
+   "world": {
+    "text": "기술업계 가톨릭 개종, 자유주의의 절대화, 암흑물질 등 폭넓은 에세이가 이어졌다.",
+    "links": [
+     {
+      "title": "기술업계에서 가톨릭 개종이 늘어나는 이유",
+      "url": "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech"
+     },
+     {
+      "title": "자유주의의 절대화",
+      "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
+     },
+     {
+      "title": "암흑물질을 찾아서",
+      "url": "https://aeon.co/videos/a-mystery-particle-hidden-black-holes-five-theories-of-dark-matter"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "cognition": {
+   "kr": {
+    "text": "산후우울증 구분법과 앉아 있는 시간이 우울 위험을 높인다는 연구가 소개됐다.",
+    "links": [
+     {
+      "title": "출산 후 이유 없는 눈물과 죄책감, 산후우울감과 산후우울증의 결정적 차이",
+      "url": "http://www.psychiatricnews.net/news/articleView.html?idxno=36864"
+     },
+     {
+      "title": "앉아 있는 시간이 길수록 우울 위험 높아진다",
+      "url": "http://www.psychiatricnews.net/news/articleView.html?idxno=36850"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "악령 체험, 대마초와 뇌 연결, 전쟁 생존자의 기억 변화 등 마음 연구가 나왔다.",
+    "links": [
+     {
+      "title": "\"유령이 나를 죽이려 했다\"",
+      "url": "https://nautil.us/ghosts-tried-to-murder-me-1287693/"
+     },
+     {
+      "title": "만성 대마초 사용, 중년 성인의 뇌 연결 약화와 관련",
+      "url": "https://www.psypost.org/chronic-cannabis-use-linked-to-weaker-brain-connections-in-middle-aged-adults/"
+     },
+     {
+      "title": "전쟁 생존자들이 자기 생생한 기억을 믿지 않게 되는 이유",
+      "url": "https://www.psypost.org/why-war-survivors-sometimes-stop-believing-their-own-vivid-memories/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "ai_alignment": {
+   "kr": {
+    "text": "미국 주들의 AI 기업 소송과 그록 유족 소송, 전 연구원들의 안전성 검증 비판이 나왔다.",
+    "links": [
+     {
+      "title": "미국 4개 주, 미·중 AI 기업 제소...\"안전성 확인까지 개발 중단해야\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218541"
+     },
+     {
+      "title": "'그록' 이용자 사망으로 머스크 피소...도박 중독·안전장치 쟁점",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218616"
+     },
+     {
+      "title": "오픈AI·앤트로픽 전 연구원들 \"안전성 검증은 모델 출시를 위한 절차에 불과\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "AI 통제 평가의 약점과 보상 해킹, 정렬 평가 공개 등 안전 연구 글이 이어졌다.",
+    "links": [
+     {
+      "title": "'통제 평가'는 영 믿기 어렵다",
+      "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+     },
+     {
+      "title": "METR 과제에서의 '보상 해킹'에 관한 기본 질문 5가지",
+      "url": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+     },
+     {
+      "title": "시스템 카드의 AI 정렬 평가 12개를 재현해 공개",
+      "url": "https://www.alignmentforum.org/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "science": {
+   "kr": {
+    "text": "우주 쓰레기 캠프와 한국형 우주고속도로, 국가위성 통합 운영이 소개됐다.",
+    "links": [
+     {
+      "title": "\"우주쓰레기 어떻게 치울까?\"···중앙과학관, 겨울방학 과학캠프 개최",
+      "url": "http://www.hellodd.com/news/articleView.html?idxno=114261"
+     },
+     {
+      "title": "'한국형 우주고속도로 건설' 정부·기업 맞손<br>발사체 자립 넘어 수송 주도권 확보",
+      "url": "http://www.hellodd.com/news/articleView.html?idxno=114285"
+     },
+     {
+      "title": "흩어진 위성운영 하나로···우주청, 국가위성 통합운영 추진",
+      "url": "http://www.hellodd.com/news/articleView.html?idxno=114310"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "AI가 수학을 바꿨다는 논의와 NASA 우주망원경 첫 사진 예고가 이어졌다.",
+    "links": [
+     {
+      "title": "AI가 수학을 완전히 뒤집어 놓았다",
+      "url": "https://www.newscientist.com/article/2593905-ai-has-completely-turned-mathematics-on-its-head/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     },
+     {
+      "title": "NASA 로만 우주망원경, 다음 주 첫 사진 공개…'픽셀 하나'를 차지할 수도",
+      "url": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/"
+     },
+     {
+      "title": "최근 수학 '대발견' 공개 방식, 책임 있는 과학 공개에 못 미친다",
+      "url": "https://www.newscientist.com/article/2605378-the-latest-mathpocalypse-drop-is-a-new-low-for-responsible-scientific-disclosure/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "literature": {
+   "kr": {
+    "text": "윤동주문학대상에 용혜원 시인이 뽑혔다.",
+    "links": [
+     {
+      "title": "‘윤동주문학대상’에 용혜원 시인 「푸른 하늘에 시 한 편 써놓고 싶다」 외 9편 선정",
+      "url": "https://www.readersnews.com/news/articleView.html?idxno=201007"
+     }
+    ],
+    "change": "down"
+   },
+   "world": {
+    "text": "이민 단속 비판과 이란계 작가의 심경, 올해의 책 목록이 이어졌다.",
+    "links": [
+     {
+      "title": "법이 통하지 않는 구역",
+      "url": "https://www.nybooks.com/online/2026/12/17/a-law-free-zone-trump-ice-deportations/"
+     },
+     {
+      "title": "이를 악문 대중",
+      "url": "https://www.nybooks.com/online/2026/12/19/a-public-gritting-its-teeth-orly-noy/"
+     },
+     {
+      "title": "올해의 우리가 좋아하는 책 2026",
+      "url": "https://www.theparisreview.org/blog/2026/12/16/our-favorite-books-of-2026/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "art_criticism": {
+   "kr": {
+    "text": "한국화 중흥을 바라는 평론과 현대 수묵의 종이를 짚는 연재가 이어졌다.",
+    "links": [
+     {
+      "title": "[윤진섭 비평관점] 한국화의 중흥을 위하여",
+      "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106146"
+     },
+     {
+      "title": "[박수억 수묵평론] 16. 현대 수묵에서 종이는 무엇이 되었는가",
+      "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106172"
+     },
+     {
+      "title": "[김종근 미술평론] 우주에서의 울림과 대화, 정희경",
+      "url": "https://www.artkoreatv.com/news/articleView.html?idxno=106196"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "미술관 관장 선임 소식과 올해의 소장품 15점, MoMA 직원 소송이 나왔다.",
+    "links": [
+     {
+      "title": "리중머우, 홍콩고궁문화박물관 새 관장에 선임",
+      "url": "https://www.artforum.com/news/li-zhongmou-named-director-of-hong-kong-palace-museum-1234765974/"
+     },
+     {
+      "title": "2026년을 대표하는 박물관 소장품 15점",
+      "url": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/"
+     },
+     {
+      "title": "MoMA 매장 직원, 장애 차별 혐의로 소송",
+      "url": "https://www.artforum.com/news/employee-sues-moma-alleged-disability-discrimination-1234766233/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "art": {
+   "kr": {
+    "text": "송은미술대상과 내년 미술관 전시 계획, 국립현대미술관 400만 관람객이 전해졌다.",
+    "links": [
+     {
+      "title": "송은미술대상 본선작가 20인 신작 한자리에…내달 대상 발표",
+      "url": "https://www.yna.co.kr/view/AKR20261216160300005"
+     },
+     {
+      "title": "서울시립미술관 2027 시즌, ‘공동체’ 화두로 국내외 작가 조명",
+      "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49276"
+     },
+     {
+      "title": "국립현대미술관 올해 관람객 400만명 돌파…개관 이래 최다",
+      "url": "https://www.yna.co.kr/view/AKR20261217106100005"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": null
+  },
+  "design_arch": {
+   "kr": {
+    "text": "표준지 공시지가 상승과 건축사협회 선거 토론, 2027 디자인 트렌드가 나왔다.",
+    "links": [
+     {
+      "title": "’27년 표준지 공시지가 3.64%·표준주택 공시가격 2.83% 상승",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21569"
+     },
+     {
+      "title": "[제35대 회장선거 후보자 토론회②] 건축사의 업역과 권익을 지키기 위한 협회의 역할은…자정 활동·전문성 입증·정체성 확립",
+      "url": "http://www.ancnews.kr/news/articleView.html?idxno=21583"
+     },
+     {
+      "title": "핀터레스트가 예측한 2027년은 어떤 모습일까?",
+      "url": "https://design.co.kr/article/185857/#utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%2580%25ed%2584%25b0%25eb%25a0%2588%25ec%258a%25a4%25ed%258a%25b8%25ea%25b0%2580-%25ec%2598%2588%25ec%25b8%25a1%25ed%2595%259c-2027%25eb%2585%2584%25ec%259d%2580-%25ec%2596%25b4%25eb%2596%25a4-%25eb%25aa%25a8%25ec%258a%25b5%25ec%259d%25bc%25ea%25b9%258c"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "영국 문화재 등록 후보 건물과 마이애미 초고층 완공, 주택 설계가 소개됐다.",
+    "links": [
+     {
+      "title": "영국의 '아주 다채로운' 건축물 11곳, 문화재 등록 자격 얻어",
+      "url": "https://www.dezeen.com/2026/12/16/twentieth-century-society-coming-of-age/"
+     },
+     {
+      "title": "마이애미 월도프 아스토리아 초고층 빌딩, 최고 높이 도달",
+      "url": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/"
+     },
+     {
+      "title": "IGArchitects stacks metal-clad boxes to create compact family home in Tokyo",
+      "url": "https://www.dezeen.com/2026/12/20/assembled-boxes-igarchitects/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "photo_video": {
+   "kr": null,
+   "world": {
+    "text": "카메라 브랜드 올해 결산이 이어지고 웹 망원경 사진과 사진전 소식이 나왔다.",
+    "links": [
+     {
+      "title": "2026년의 OM 시스템: 이걸론 부족하다",
+      "url": "https://petapixel.com/2026/12/15/om-system-in-2026-we-need-more-than-this/"
+     },
+     {
+      "title": "2026년의 시그마: 어떻게 이렇게 계속 해내나",
+      "url": "https://petapixel.com/2026/12/17/sigma-in-2026-how-does-sigma-keep-doing-this/"
+     },
+     {
+      "title": "웹 망원경, 우주에서 가장 오래되고 무거운 별을 처음 포착했을 가능성",
+      "url": "https://petapixel.com/2026/12/18/webb-offers-a-possible-first-look-at-the-universes-oldest-most-massive-stars/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "visual_culture": {
+   "kr": null,
+   "world": {
+    "text": "크리스마스 종이 마을과 지하철 예술 책, 치유 설치 작품이 소개됐다.",
+    "links": [
+     {
+      "title": "짐앤주, 종이로만 만든 눈 덮인 크리스마스 마을을 밝히다",
+      "url": "https://www.thisiscolossal.com/2026/12/zim-zou-christmas-village-loop-porsche-paper-sculpture/"
+     },
+     {
+      "title": "『뉴욕 지하철의 예술』, 수백 점의 지하 설치작품 소개",
+      "url": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/"
+     },
+     {
+      "title": "과달루페 마라비야, 뉴욕 홀을 치유의 빛나는 성소로 바꾸다",
+      "url": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "ai_industry": {
+   "kr": {
+    "text": "오픈AI의 RSI 자제 선언과 앤트로픽의 외부용 클로드 제한, 업계 반발이 이어졌다.",
+    "links": [
+     {
+      "title": "오픈AI, 완전한 RSI 추진 않기로...\"인간 이해 못 따라가면 중단\"",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218495"
+     },
+     {
+      "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649"
+     },
+     {
+      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218592"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "구글의 음성·음악 AI와 메타 뮤즈 기능 추가, 앤트로픽 제한 논란이 나왔다.",
+    "links": [
+     {
+      "title": "제미나이 라이브 1과 듀플렉스 1로 더 자연스러운 AI 대화를 구현",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+     },
+     {
+      "title": "메타 뮤즈의 새 이미지·영상 기능으로 이야기를 만들어 보세요",
+      "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+     },
+     {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "ai_practice": {
+   "kr": {
+    "text": "메타 뮤즈 윈도우 앱과 AI 안경 탑재, 구글 헬륨·모델 스페셜라이저가 나왔다.",
+    "links": [
+     {
+      "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506"
+     },
+     {
+      "title": "메타, AI 안경에 에이전트 '뮤즈' 탑재...음성으로 작업까지 수행",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218553"
+     },
+     {
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "아마존·구글이 AI 에이전트 비용 확인과 활용 안내서를 잇달아 내놨다.",
+    "links": [
+     {
+      "title": "AI 에이전트 비용 이해하기: 아마존 베드록 에이전트코어로 에이전트별 비용 확인",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+     },
+     {
+      "title": "기업용 생성형 AI 활용 가이드 88개 이상",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/"
+     },
+     {
+      "title": "루커, 챗GPT 워크의 데이터 에이전트에 검증된 기업 지표 연결",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "dev_methods": {
+   "kr": {
+    "text": "토스가 종이 없는 업무와 영상 인증, LLM 관문 구축 사례를 공유했다.",
+    "links": [
+     {
+      "title": "페이퍼 제로 #1: 인터넷 은행에 종이 서류가 들어오면",
+      "url": "https://toss.tech/article/paper-zero-1"
+     },
+     {
+      "title": "은행 망 안에서 WebRTC로 영상 인증 시스템 만들기",
+      "url": "https://toss.tech/article/webrtc-video-verification"
+     },
+     {
+      "title": "폭발하는 수요를 감당하는 토스증권 LLM 게이트웨이 구축기",
+      "url": "https://toss.tech/article/securities-llm-gateway"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "에이전트 권한 관리와 코딩 AI 비용 절감, 클라우드플레어 지출 한도가 소개됐다.",
+    "links": [
+     {
+      "title": "QCon AI 뉴욕 2026 - 소프트웨어가 사용자가 될 때: 에이전트의 신원과 권한",
+      "url": "https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+     },
+     {
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+     },
+     {
+      "title": "클라우드플레어, 워커스·듀러블 오브젝트에 사용 한도 기능 도입",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "hacker_news": {
+   "kr": null,
+   "world": {
+    "text": "안나의 아카이브 종료와 앤트로픽 차단 논쟁, 클라우드플레어 차단이 화제였다.",
+    "links": [
+     {
+      "title": "안나의 아카이브의 종말",
+      "url": "https://annas-archive.gl/"
+     },
+     {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic"
+     },
+     {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"
+     }
+    ],
+    "change": "new"
+   }
+  },
+  "ml_papers": {
+   "kr": null,
+   "world": {
+    "text": "AI의 자율 연구·3D 과제 능력을 재는 새 평가 기준 논문이 이어졌다.",
+    "links": [
+     {
+      "title": "OpenPhysics-Bench: 물리학 최전선에서 AI의 자율 연구 능력 재기",
+      "url": "https://huggingface.co/papers/2612.18501"
+     },
+     {
+      "title": "Embodied-SafeWorld: 몸을 가진 AI의 사람 중심 안전성 평가 기준",
+      "url": "https://huggingface.co/papers/2612.21936"
+     },
+     {
+      "title": "ARC-AGI-3D: 3D 환경에서 추상적 목표 수행 능력 평가",
+      "url": "https://huggingface.co/papers/2612.28817"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "data_eng": {
+   "kr": null,
+   "world": {
+    "text": "데이터브릭스·아마존·스노우플레이크가 AI 시대용 데이터 저장과 보안 기능을 소개했다.",
+    "links": [
+     {
+      "title": "유니티 온톨로지 소개: 기업용 AI를 위한 개방형 업무 맥락 계층",
+      "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+     },
+     {
+      "title": "아마존 오픈서치 최적화 엔진 들여다보기",
+      "url": "https://aws.amazon.com/blogs/big-data/inside-the-amazon-opensearch-service-optimized-engine/"
+     },
+     {
+      "title": "AI 데이터 보안: 예방과 복구 통제",
+      "url": "https://www.snowflake.com/content/snowflake-site/global/en/blog/ai-data-security-prevention-recovery-controls"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "security": {
+   "kr": {
+    "text": "우리은행·포스코이앤씨·한수원 등 국내 기업과 기관의 개인정보 유출이 잇따랐다.",
+    "links": [
+     {
+      "title": "우리은행, 개인정보 1만4000건 유출... 제휴서비스 신청 시스템 해킹",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148067"
+     },
+     {
+      "title": "[단독] 포스코이앤씨 개인정보 유출... ‘더샵’ 홈페이지 접속 불가",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148090"
+     },
+     {
+      "title": "한수원, 시스템 침해로 임직원 1만7000명 정보 유출... 전자조달 시스템 인증 취약점 노려",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148117"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "포티넷·시스코·소닉월 장비 결함이 실제 공격에 쓰이고 위챗 취약점이 드러났다.",
+    "links": [
+     {
+      "title": "해커들이 포티웹 심각한 결함을 악용해 가짜 관리자 계정 생성",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+     },
+     {
+      "title": "시스코, 방화벽 최고 위험도 결함 경고…이미 공격에 악용",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+     },
+     {
+      "title": "소닉월, 공격받는 SMA1000 심각한 결함 경고",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "gadgets": {
+   "kr": {
+    "text": "삼성 DX부문 적자와 마이크로 LED 스마트워치, 아이폰18e 소식이 나왔다.",
+    "links": [
+     {
+      "title": "[위기의 삼성 DX]② 갤럭시는 원가에, TV·가전은 中 공세에 발목",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681570"
+     },
+     {
+      "title": "삼성, 마이크로 LED 기반 스마트워치 개발 추진…생태계 완성",
+      "url": "https://www.etnews.com/20261218000289"
+     },
+     {
+      "title": "아이폰18e, 아이폰18과 비슷하게 나오나",
+      "url": "https://zdnet.co.kr/view/?no=20261218153909"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "메타 뮤즈 윈도 앱과 알렉사의 아마존 포토 탑재, 구글북 리눅스 앱이 소개됐다.",
+    "links": [
+     {
+      "title": "메타의 AI '뮤즈', 윈도 앱 출시",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+     },
+     {
+      "title": "알렉사가 아마존 포토 앱에 온다",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search"
+     },
+     {
+      "title": "리눅스 앱 지원, 구글북의 가장 큰 문제 하나를 해결",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "construction_it": {
+   "kr": {
+    "text": "이동로봇 정책 논의와 현대차그룹 새만금 AI 데이터센터 착공 추진이 전해졌다.",
+    "links": [
+     {
+      "title": "교통안전공단, 이동로봇 산업 성장 기반 마련 주력",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346022"
+     },
+     {
+      "title": "현대차그룹 새만금 투자 본격화… AI 데이터센터 내년 3월 착공 추진",
+      "url": "http://www.ikld.kr/news/articleView.html?idxno=346191"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "건설 로봇 투자와 데이터센터 시멘트 자율주행 배송, 인텔 공장 시공사 선정이 나왔다.",
+    "links": [
+     {
+      "title": "홀먼, 더스티 로보틱스에 투자하며 건설기술 진출",
+      "url": "https://www.constructiondive.com/news/holman-invests-dusty-robotics-fleet-management-ai/885967/"
+     },
+     {
+      "title": "와비 자율주행 트럭, 크루소 데이터센터 공사에 시멘트 배송",
+      "url": "https://www.constructiondive.com/news/autonomous-trucks-delivering-cement-texas-data-center-project/886285/"
+     },
+     {
+      "title": "인텔, 200억 달러 애리조나 반도체 공장 시공사로 벡텔 선정",
+      "url": "https://www.constructiondive.com/news/intel-bechtel-arizona-semiconductor-fab/886249/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "erp_si": {
+   "kr": {
+    "text": "삼성SDS·LG CNS 등 클로드 판매사 선정과 LG 계열사 ID 유출이 전해졌다.",
+    "links": [
+     {
+      "title": "삼성SDS·LG CNS·SK AX·메가존, ‘클로드’ 리셀러로",
+      "url": "https://www.dt.co.kr/article/12100744"
+     },
+     {
+      "title": "LG CNS 등 4개 계열사 임직원 ID 유출…개인정보위 신고",
+      "url": "https://www.bloter.net/news/articleView.html?idxno=681730"
+     },
+     {
+      "title": "포스코DX, HL D&I한라에 기업용 생성형 AI ‘P-GPT’ 공급",
+      "url": "https://www.dt.co.kr/article/12100749"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": null
+  },
+  "freelance": {
+   "kr": null,
+   "world": {
+    "text": "프리랜서 연말 세금 팁과 올해 일을 돌아보는 질문이 소개됐다.",
+    "links": [
+     {
+      "title": "프리랜서 연말 세금 팁: 2026년이 끝나기 전에 할 일",
+      "url": "https://blog.freelancersunion.org/2026/12/15/year-end-tax-tips-for-freelancers-what-to-do-before-2026-ends/"
+     },
+     {
+      "title": "프리랜서 자기 점검: 2026년 내 일을 돌아보는 10가지 질문",
+      "url": "https://blog.freelancersunion.org/2026/12/14/a-freelancer-self-evaluation-10-questions-to-ask-yourself-about-your-work-in-2026/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "kr_top": {
+   "kr": {
+    "text": "대법원장 탄핵심판 평의가 열리고 대학 학생총회 반발이 번졌으며 한미 회담이 열렸다.",
+    "links": [
+     {
+      "title": "조희대 탄핵심판 논의 본격화…헌재, 첫 전원재판부 평의 돌입(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261217060000004"
+     },
+     {
+      "title": "고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261218002152004"
+     },
+     {
+      "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합2보)",
+      "url": "https://www.yna.co.kr/view/AKR20261219012252001"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": null
+  },
+  "world_top": {
+   "kr": {
+    "text": "이스라엘 시위 격화와 미중 협력 언급, 이란의 금괴 제재 회피가 전해졌다.",
+    "links": [
+     {
+      "title": "이스라엘 우파 반정부 시위 격화…아랍계 시민 표적 공격도",
+      "url": "https://www.yna.co.kr/view/AKR20261216173700079"
+     },
+     {
+      "title": "中왕이 \"미중, 새로운 협력 공감대…투키디데스 함정 극복 가능\"",
+      "url": "https://www.yna.co.kr/view/AKR20261217074300089"
+     },
+     {
+      "title": "\"이란, 제재 회피에 금괴 동원…무역·자금 우회로\"",
+      "url": "https://www.yna.co.kr/view/AKR20261218041100009"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "러·우 포로 교환과 평화유지군 사망, 엡스타인 법, 맨지오니 선고가 전해졌다.",
+    "links": [
+     {
+      "title": "러시아와 우크라이나, 전쟁 중 최대 규모 포로 교환 시작",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "시리아 남부서 이스라엘 포격에 유엔 평화유지군 4명 사망",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "title": "트럼프 거부권을 의회가 뒤집어 새 엡스타인 파일 법안 확정",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "opinion": {
+   "kr": {
+    "text": "트럼프의 G20 발언과 한미회담, 국민배당과 정부 부채를 다룬 사설이 이어졌다.",
+    "links": [
+     {
+      "title": "[사설]트럼프 ‘G20 생중계 쇼’가 드러낸 갈등과 반목, 그리고 결탁",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261215/135207459/2"
+     },
+     {
+      "title": "[사설]李-트럼프 마러라고 회담… 동맹 ‘이익 균형’ 찾는 담판을",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261216/135214745/2"
+     },
+     {
+      "title": "[사설]일반정부 부채 156조 급증… 습관성 추경 등이 키운 방만 재정",
+      "url": "https://www.donga.com/news/Opinion/article/all/20261218/135228900/2"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "범죄 변화와 AI의 과학 부정 폭로, 미국의 청정에너지 경쟁을 다룬 논평이 나왔다.",
+    "links": [
+     {
+      "title": "범죄와 대규모 수감 현상, 뜻밖의 이유로 바뀌고 있다",
+      "url": "https://www.nytimes.com/2026/12/16/opinion/crime-incarceration-youth.html"
+     },
+     {
+      "title": "AI가 과학 연구의 부정이 얼마나 많은지 곧 드러낼 것이다",
+      "url": "https://www.nytimes.com/2026/12/18/opinion/science-ai-misconduct.html"
+     },
+     {
+      "title": "미국의 손실은 세계 기후의 이득",
+      "url": "https://www.nytimes.com/video/opinion/100000011344061/americas-loss-is-the-worlds-climate-gain.html"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "market": {
+   "kr": {
+    "text": "코스피가 5,000선 위에서 오르내렸고 연말 산타랠리 기대가 커졌다.",
+    "links": [
+     {
+      "title": "코스피, 간신히 반등해 5,000선 사수…코스닥 1% 하락(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261216139551008"
+     },
+     {
+      "title": "코스피, 보합권 등락하다 0.06%↓…사흘만에 하락 마감(종합)",
+      "url": "https://www.yna.co.kr/view/AKR20261218124951008"
+     },
+     {
+      "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
+      "url": "https://www.hankyung.com/article/2026121896566"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": null
+  },
+  "industry": {
+   "kr": {
+    "text": "삼성 DX부문 임원 연봉 동결과 현대차 아이오닉3 안전 평가, 수소버스가 나왔다.",
+    "links": [
+     {
+      "title": "삼성전자 DX부문 임원 전원 내년 연봉 동결…\"흑자전환 결의\"",
+      "url": "https://www.yna.co.kr/view/AKR20261216109000003"
+     },
+     {
+      "title": "현대차 아이오닉3, 유럽 안전성 평가서 별 5개 최고 안전등급",
+      "url": "https://www.yna.co.kr/view/AKR20261217039200003"
+     },
+     {
+      "title": "현대차, 수소전기 저상 광역버스 첫 출시…1회 충전 1천130㎞",
+      "url": "https://www.yna.co.kr/view/AKR20261221032500003"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "마이크론 호실적과 나이키 부진, TSMC 텍사스 증설이 대비를 이뤘다.",
+    "links": [
+     {
+      "title": "마이크론, 매출 4배 넘게 늘며 실적 예상 상회…주가는 하락",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+     },
+     {
+      "title": "나이키, 모든 주요 시장 매출 감소로 실적·매출 예상 밑돌아",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+     },
+     {
+      "title": "애벗 주지사, TSMC 226억 달러 텍사스 증설로 업적 남기려 한다",
+      "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "labor": {
+   "kr": {
+    "text": "산재 은폐 관행과 이주노동자 계약·임금체불 문제, 고령 실업급여 증가가 다뤄졌다.",
+    "links": [
+     {
+      "title": "산업단지의 가짜 3.3, 산재 사고까지 덮을 수 있을까",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238310"
+     },
+     {
+      "title": "[세계 이주민의 날]HD현대중공업 이주노동자들이 ‘나쁜 계약’이라 부른 이유",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238336"
+     },
+     {
+      "title": "이주노동자 임금체불 보호막의 허와 실",
+      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238353"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "급여 조정 우선순위가 낮고 부부 가족휴가 법안과 단일 건강보험 지지가 나왔다.",
+    "links": [
+     {
+      "title": "급여 조정을 우선시하는 고용주는 3분의 1 미만",
+      "url": "https://www.hrdive.com/news/few-employers-prioritizing-compensation-changes/886058/"
+     },
+     {
+      "title": "같은 회사 다니는 부부, 각각 12주 가족 휴가 쓸 수 있게 될 듯",
+      "url": "https://www.hrdive.com/news/fmla-fair-leave-act/886221/"
+     },
+     {
+      "title": "미국인의 단일 건강보험 지지, 갤럽 조사 사상 최고",
+      "url": "https://www.hrdive.com/news/americans-support-for-single-payer-healthcare-hits-record-high-gallup/886336/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "health": {
+   "kr": {
+    "text": "견과류와 장내 세균 연구, 비만 수술과 약물 비교, 미국 홍역 확산이 전해졌다.",
+    "links": [
+     {
+      "title": "[건강포커스] \"견과류 먹으면 장내 세균 달라진다…당뇨병 위험도 낮아\"",
+      "url": "https://www.yna.co.kr/view/AKR20261215186700009"
+     },
+     {
+      "title": "[건강포커스] \"비만 수술, GLP-1 계열 약물보다 2년 후 체중 감량 효과 커\"",
+      "url": "https://www.yna.co.kr/view/AKR20261216151800009"
+     },
+     {
+      "title": "\"두더지잡기 같다\"…미국서 홍역 확진자 2주새 1천700명 늘어",
+      "url": "https://www.yna.co.kr/view/AKR20261219024900075"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "여러 암 혈액검사 승인과 효용 논란, mRNA 암 백신 가능성이 나왔다.",
+    "links": [
+     {
+      "title": "미국 FDA, 여러 암을 찾는 혈액검사 승인",
+      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+     },
+     {
+      "title": "조기 암 발견을 약속한 혈액검사, 많은 환자에겐 혼란만 남긴다",
+      "url": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+     },
+     {
+      "title": "mRNA 백신, 방광암에서 가능성 보여",
+      "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "climate": {
+   "kr": {
+    "text": "데이터센터 탄소배출 증가와 열분해유 공장, 12월 이상 고온이 다뤄졌다.",
+    "links": [
+     {
+      "title": "데이터센터 탄소배출 25% 늘었는데, 정부 대책은 빈손",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22583"
+     },
+     {
+      "title": "버려진 플라스틱이 ‘기름’으로…로우카본, 강진에 열분해유 공장 첫 삽",
+      "url": "http://www.e2news.com/news/articleView.html?idxno=337213"
+     },
+     {
+      "title": "[박치현의 기후과학] 겨울이 회춘하나",
+      "url": "https://www.newspenguin.com/news/articleView.html?idxno=22597"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "유럽 산불 위험과 LA 산불 뒤 독성 화학물질, 첫 손실·피해 기금 지원이 나왔다.",
+    "links": [
+     {
+      "title": "유럽 보호구역이 산불 위험에 점점 더 노출되는 이유",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk"
+     },
+     {
+      "title": "2025 LA 산불 뒤 '영원한 화학물질' 높은 수치 검출",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study"
+     },
+     {
+      "title": "최후의 기후 기금, 개발도상국에 첫 지원금 승인",
+      "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "mobility": {
+   "kr": {
+    "text": "현대차·GM 공동 개발 중단과 수입 전기차 재구매 의향, 무쏘 EV 안전 논란이 나왔다.",
+    "links": [
+     {
+      "title": "'연간 80만 대 구상에 제동' 현대차·GM, 2년 만에 신차 공동 개발 중단",
+      "url": "http://www.autoherald.co.kr/news/articleView.html?idxno=62563"
+     },
+     {
+      "title": "수입 전기차 구입자 79%, “다음 차도 전기차”",
+      "url": "https://www.motorgraph.com/news/articleView.html?idxno=45152"
+     },
+     {
+      "title": "'같은 자동차, 다른 안전성' KGM 무쏘 EV, 호주 충돌 시험서 별 0개",
+      "url": "http://www.autoherald.co.kr/news/articleView.html?idxno=62597"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "전기 소방차와 버스, 콜로라도 전기차 보조금 등 전기차 확산 소식이 이어졌다.",
+    "links": [
+     {
+      "title": "로젠바워 전기 소방차, 출동 시간 크게 줄였다",
+      "url": "https://electrek.co/2026/12/16/the-verdict-is-in-rosenbauer-rt-electric-fire-truck-slashes-departmet-response-times/"
+     },
+     {
+      "title": "콜로라도, 새 전기차 최대 7,500달러 할인…단 조건이 있다",
+      "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch/"
+     },
+     {
+      "title": "오하이오 신시내티, 첫 배터리 전기 버스 투입",
+      "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "education": {
+   "kr": {
+    "text": "대학 AI 교육 강화와 디지털 안전교육 의무화, 작은 사립학교 해산 지원이 추진된다.",
+    "links": [
+     {
+      "title": "대학 AI 교육, 기초소양 넘어 전공 연계 강화",
+      "url": "http://www.hangyo.com/news/article.html?no=110449"
+     },
+     {
+      "title": "학생·교직원·학부모 디지털 안전교육 의무화 추진",
+      "url": "http://www.hangyo.com/news/article.html?no=110469"
+     },
+     {
+      "title": "학령인구 감소 소규모 사립학교 해산 지원 추진",
+      "url": "http://www.hangyo.com/news/article.html?no=110488"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "미국 학교의 화면 사용 되돌리기와 예산 부족, AI 시대 소속감 논의가 나왔다.",
+    "links": [
+     {
+      "title": "학교 화면 교육, 시계를 되돌리다",
+      "url": "https://hechingerreport.org/turning-back-the-clock-on-screens-in-school/"
+     },
+     {
+      "title": "학교 폐쇄와 교사 감원: 예산 부족이 켄터키 학생들에게 미친 영향",
+      "url": "https://hechingerreport.org/school-closures-and-teacher-cuts-how-a-budget-shortfall-hit-students-in-kentucky/"
+     },
+     {
+      "title": "AI가 못 재는 것: 새로운 학교에서 소속감 키우기",
+      "url": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "travel": {
+   "kr": {
+    "text": "통합 대한항공 출범과 일본 방문 한국인 1,000만 명, 고환율 속 여행업이 다뤄졌다.",
+    "links": [
+     {
+      "title": "6년 만에 통합 대한항공 출범…항공시장 재편 본격화",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500952"
+     },
+     {
+      "title": "“역사상 처음” 일본 관광 새 역사 쓴 한국인 1,000만 명",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500951"
+     },
+     {
+      "title": "환율 1,500원 뚫고 기름값 고공행진…고비용에 출렁인 여행산업",
+      "url": "https://www.traveltimes.co.kr/news/articleView.html?idxno=500926"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "미국 해외 방문객 감소와 크루즈 업체 투자 확대, 항공 좌석 논란이 나왔다.",
+    "links": [
+     {
+      "title": "미국 해외 방문객 7% 감소, 1억 명과 격차 더 벌어져",
+      "url": "https://skift.com/2026/12/17/us-overseas-arrivals-drop-7-widening-the-gap-to-100-million-visitors/"
+     },
+     {
+      "title": "카니발, 2027년 설비투자 목표 60% 증가…대부분 신조선 외 용도",
+      "url": "https://skift.com/2026/12/18/carnivals-capex-target-goes-beyond-new-ships/"
+     },
+     {
+      "title": "Delta Criticized For Downgrading Honeymooners On 9-Hour Flight While Still Selling Premium Seats",
+      "url": "https://simpleflying.com/delta-air-lines-honeymoon-downgrade-9-hour-flight-selling-premium-seat/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "sports": {
+   "kr": {
+    "text": "메시 3년 연속 MVP와 이현중 쇼케이스, 홍현지 첫 한국인 우승이 전해졌다.",
+    "links": [
+     {
+      "title": "메시, 미국프로축구 3년 연속 MVP '새 역사'…3회 수상도 처음",
+      "url": "https://www.yna.co.kr/view/AKR20261216017600007"
+     },
+     {
+      "title": "\"매 경기 변하지 않는 자세로\" NBA 구단 관계자들이 지켜본다... 쇼케이스 앞둔 韓 에이스 이현중 마음가짐은?",
+      "url": "http://www.rookie.co.kr/news/articleView.html?idxno=132509"
+     },
+     {
+      "title": "홍현지, 18번홀 극적 버디…골프존 차이나오픈 첫 한국인 챔피언",
+      "url": "https://www.yna.co.kr/view/AKR20261221031400007"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "NBA 트레이드 소문과 신생 팀 부여, 레너드 수술이 화제였다.",
+    "links": [
+     {
+      "title": "2027년 NBA 트레이드 마감 후보 50명: 앤서니 데이비스, 조엘 엠비드, 폴 조지 등",
+      "url": "https://www.cbssports.com/nba/news/2027-top-50-nba-trade-deadline-candidates/"
+     },
+     {
+      "title": "NBA, 210억 달러 규모로 라스베이거스·시애틀에 신생 팀 부여 전망",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/nba-expansion-las-vegas-seattle-supersonics-2029"
+     },
+     {
+      "title": "카와이 레너드 부상 소식: 랩터스 스타, 무릎 수술…복귀 시점 불투명",
+      "url": "https://www.cbssports.com/nba/news/kawhi-leonard-injury-update-raptors-knee-surgery/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "entertainment": {
+   "kr": {
+    "text": "어벤져스 둠스데이가 한국과 북미에서 흥행했고 박보검이 올해의 탤런트로 뽑혔다.",
+    "links": [
+     {
+      "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파…평가는 엇갈려",
+      "url": "https://www.yna.co.kr/view/AKR20261217180200005"
+     },
+     {
+      "title": "'둠스데이', 개봉주말 북미 5천억원 흥행 수입…할리우드 신기록",
+      "url": "https://www.yna.co.kr/view/AKR20261221002500075"
+     },
+     {
+      "title": "박보검, 2년 연속 올해를 빛낸 탤런트…한국갤럽 조사",
+      "url": "https://www.yna.co.kr/view/AKR20261216121300005"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "제임스 테일러 집 화재와 스칼렛 요한슨 배트맨 2 출연, 리얼 하우스와이브스 출연자 추락이 전해졌다.",
+    "links": [
+     {
+      "title": "제임스 테일러, 화재로 매사추세츠 집 '전소' 심경 밝혀",
+      "url": "https://www.hollywoodreporter.com/music/music-news/james-taylor-total-loss-massachusetts-home-fire-1236779553/"
+     },
+     {
+      "title": "스칼렛 요한슨 \"로버트 패틴슨과 오래 작업하고 싶어 '배트맨 2' 합류\"",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/"
+     },
+     {
+      "title": "‘Real Housewives of Beverly Hills’ Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: ‘It’s a Miracle I Survived’",
+      "url": "https://variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784/"
+     }
+    ],
+    "change": "continue"
+   }
+  },
+  "culture_books": {
+   "kr": {
+    "text": "옛 영화 재개봉과 제야 공연 매진, 오규 소라이 선집 출간이 나왔다.",
+    "links": [
+     {
+      "title": "신작 틈새 파고드는 옛 영화들…재개봉·거장 특별전 잇따라",
+      "url": "https://www.yna.co.kr/view/AKR20261218128700005"
+     },
+     {
+      "title": "한 해의 마지막 밤까지 공연장에서…전국 제야 무대 인기",
+      "url": "https://www.yna.co.kr/view/AKR20261220011200005"
+     },
+     {
+      "title": "[신간] 에도시대 일본의 문제적 지식인…'오규 소라이 선집'",
+      "url": "https://www.yna.co.kr/view/AKR20261218050500005"
+     }
+    ],
+    "change": "continue"
+   },
+   "world": {
+    "text": "소설 서평과 크리스마스 책 선물 안내, 새 독서 모임 소개가 이어졌다.",
+    "links": [
+     {
+      "title": "사라 모스의 『겨울 손님』 오디오북 리뷰: 무모한 고백의 성탄 이야기",
+      "url": "https://www.theguardian.com/books/2026/dec/17/the-winter-guest-by-sarah-moss-audiobook-review-a-festive-tale-of-reckless-confessions"
+     },
+     {
+      "title": "최근 나온 범죄·스릴러 소설 모아보기",
+      "url": "https://www.theguardian.com/books/2026/dec/18/the-best-recent-and-thrillers-review-roundup"
+     },
+     {
+      "title": "Need a last-minute Christmas present? The best books to give every type of reader",
+      "url": "https://www.theguardian.com/books/2026/dec/20/need-a-last-minute-christmas-present-the-best-books-to-give-every-type-of-reader"
+     }
+    ],
+    "change": "continue"
+   }
+  }
+ }
+}
