@@ -26,7 +26,7 @@ import requests
 
 from datetime import date
 
-from src import history
+from src import history, tech_pick
 from src.feeds import USER_AGENT, load_config, make_excerpt
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -74,7 +74,7 @@ def fetch_hn_comments(story_id, limit=HN_TOP_COMMENTS):
 PROMPT_HEAD = """# 메일 브리핑 작업
 
 읽는 사람은 개발자가 아니다. 휴대폰으로 출근길에 훑어본다고 생각하고 쉬운 말로 쓴다. 웹 접속은 하지 않는다.
-아래 작업 A(기사별 번역·요약)와 작업 B(이번 주 흐름) 중 이 파일에 적힌 것만 한다.
+아래 작업 A(기사별 번역·요약), 작업 B(이번 주 흐름), 작업 C(이번 주 남의 기술) 중 이 파일에 적힌 것만 한다.
 """
 
 ITEMS_HEAD = """# 작업 A: 기사별 번역·요약
@@ -164,7 +164,7 @@ PROMPT_TAIL = """## 작업 A 결과 저장
 - 반드시 유효한 JSON만 저장한다. 마크다운 코드블록이나 설명을 붙이지 않는다.
 - 원소가 많아 한 번에 쓰기 길면 같은 구조로 `data/enrich_out_1.json`, `data/enrich_out_2.json` … 처럼
   여러 파일로 나눠 저장해도 된다 (id가 겹치지 않게).
-- 작업 A·B의 결과 파일 외에는 만들거나 고치지 않는다.
+- 작업 A·B·C의 결과 파일 외에는 만들거나 고치지 않는다.
 """
 
 
@@ -263,7 +263,9 @@ def prepare(translate, summarize, summarize_hn, weekly_trend=True, config=None):
     if trend:
         prepare_trend(briefing, config)
 
-    if not inputs and not trend:
+    pick = bool(briefing.get("weekly_trend")) and (DATA_DIR / tech_pick.INPUT_NAME).exists()
+
+    if not inputs and not trend and not pick:
         logger.info("Claude에게 맡길 일이 없습니다 (옵션이 모두 꺼져 있거나 대상 기사 없음).")
         return False
 
@@ -278,6 +280,8 @@ def prepare(translate, summarize, summarize_hn, weekly_trend=True, config=None):
         logger.info("Claude 입력 준비: 기사 %d건, 작업 %s", len(inputs), counts)
     if trend:
         prompt += "\n" + TREND_TEXT
+    if pick:
+        prompt += "\n" + tech_pick.PROMPT
     (DATA_DIR / "enrich_prompt.md").write_text(prompt, encoding="utf-8")
     return True
 

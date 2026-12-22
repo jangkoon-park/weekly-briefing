@@ -130,7 +130,22 @@ def _trend_bottom(trend, config):
     )
 
 
-def build_html(briefing, heading, date_label, enrich=None, trend=None, config=None):
+def _tech_pick(pick):
+    """월요일 "이번 주 남의 기술" 1개. pick: tech_pick.load() 결과"""
+    return (
+        '<div style="margin:16px 0;padding:10px 12px;border:2px solid #1565c0">'
+        '<h2 style="margin:0 0 6px;font-size:20px;color:#1565c0">🔧 이번 주 남의 기술</h2>'
+        f'<a href="{_esc(pick["link"])}" style="color:#1a0dab;text-decoration:none;font-weight:600;font-size:18px">'
+        f'{_esc(pick["title"])}</a>'
+        f'<div style="margin:6px 0 0"><b>뭘 풀려고</b>: {_esc(pick["problem"])}</div>'
+        f'<div style="margin:2px 0 6px"><b>어떻게</b>: {_esc(pick["solution"])}</div>'
+        f'<div style="font-size:13px;color:#888">{_esc(pick["source"])} · {_esc(pick["published"])} · '
+        f'{_esc(pick["original_title"])}</div>'
+        "</div>"
+    )
+
+
+def build_html(briefing, heading, date_label, enrich=None, trend=None, config=None, pick=None):
     enrich = enrich or {}
     config = config or {}
 
@@ -171,6 +186,7 @@ def build_html(briefing, heading, date_label, enrich=None, trend=None, config=No
         f'<div style="max-width:640px;margin:0 auto;font-family:{FONT};font-size:16px;line-height:1.55;color:#222">'
         f'<h1 style="margin:0;font-size:24px">{_esc(heading)}</h1>'
         f'<div style="color:#888;font-size:14px">{_esc(date_label)}</div>'
+        f'{_tech_pick(pick) if pick else ""}'
         f'{_trend_top(trend, config) if trend else ""}'
         f'<div style="margin:12px 0;padding:8px 10px;background:#f4f4f4;font-size:16px;line-height:1.8">{toc}</div>'
         f'{"".join(body_parts)}'

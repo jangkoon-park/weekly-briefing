@@ -54,12 +54,13 @@ def sent_links_and_keys(today, days):
         for item in day.get("items", []):
             links.add(item.get("link"))
             keys.add(title_key(item.get("title", "")))
+        links.add((day.get("tech_pick") or {}).get("link"))
     links.discard(None)
     keys.discard("")
     return links, keys
 
 
-def save_day(today, briefing, enrich):
+def save_day(today, briefing, enrich, pick=None):
     """오늘 메일에 실린 기사를 data/history/<today>.json으로 저장한다."""
     HISTORY_DIR.mkdir(parents=True, exist_ok=True)
     items = []
@@ -82,7 +83,10 @@ def save_day(today, briefing, enrich):
                     }
                 )
     path = HISTORY_DIR / f"{today.isoformat()}.json"
-    path.write_text(json.dumps({"date": today.isoformat(), "items": items}, ensure_ascii=False, indent=1), encoding="utf-8")
+    record = {"date": today.isoformat(), "items": items}
+    if pick:
+        record["tech_pick"] = pick  # 이번 주 남의 기술 (다시 고르지 않게)
+    path.write_text(json.dumps(record, ensure_ascii=False, indent=1), encoding="utf-8")
     logger.info("발송 기록 저장: %s (%d건)", path, len(items))
     return path
 

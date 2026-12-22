@@ -11,7 +11,7 @@ import logging
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from src import history
+from src import history, tech_pick
 from src.feeds import collect_all, load_config, new_seen
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -49,6 +49,8 @@ def collect(weekly_trend, config=None, now_kst=None):
     seen = new_seen(links, keys)  # 메일 한 통 안에서 같은 기사·같은 사건은 한 번만
 
     groups = collect_all(config, seen=seen)
+    if weekly_trend:
+        tech_pick.collect(config, links)  # 월요일 "이번 주 남의 기술" 후보
     return {
         "generated_at": now_kst.isoformat(),
         "date": now_kst.date().isoformat(),

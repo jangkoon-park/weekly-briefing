@@ -60,6 +60,24 @@ trend_areas:
   - {key: techwork, name: "기술과 일", groups: [tech, work]}
   - {key: mind,    name: "사유와 예술", groups: [thought, literature, art]}
 
+# 월요일 메일 맨 위 "이번 주 남의 기술" 1개 (뭘 풀려고 했나 / 어떻게 풀었나).
+# 직접 해 본 이야기가 올라오는 기업 기술 블로그에서 Claude가 하나만 고릅니다. 끄려면 feeds를 비우세요.
+tech_pick:
+  hours_back: 336       # 최근 2주 글에서 고름 (한 번 실린 글은 다시 고르지 않음)
+  max_per_feed: 3       # 블로그마다 후보 최대 개수
+  text_chars: 2500      # Claude에게 보여줄 본문 앞부분 길이
+  exclude_keywords: [채용, 컨퍼런스, 밋업, 모집, hiring, webinar, podcast]
+  feeds:
+    - {name: "Meta Engineering",  url: "https://engineering.fb.com/feed/"}
+    - {name: "Netflix TechBlog",  url: "https://netflixtechblog.com/feed"}
+    - {name: "Airbnb Engineering", url: "https://medium.com/feed/airbnb-engineering"}
+    - {name: "GitHub Engineering", url: "https://github.blog/engineering/feed/"}
+    - {name: "Slack Engineering", url: "https://slack.engineering/feed/"}
+    - {name: "우아한형제들",       url: "https://techblog.woowahan.com/feed/"}
+    - {name: "네이버 D2",         url: "https://d2.naver.com/d2.atom"}
+    - {name: "당근",              url: "https://medium.com/feed/daangn"}
+    - {name: "토스",              url: "https://toss.tech/rss.xml"}
+
 x-exclude-entertainment: &exclude_entertainment
   [연예, 스포츠, 야구, 축구, 배구, 농구, 골프, 프로야구, KBO, MLB, K리그, EPL, NBA, 아이돌, 드라마, 예능, 컴백,
    열애, 결혼식, 걸그룹, 보이그룹, 가수, 배우, 시구, 감독 선임, 홈런, 결승골, 운세, 날씨, 오늘의]
