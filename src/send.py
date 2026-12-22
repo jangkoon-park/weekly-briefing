@@ -10,7 +10,7 @@ import logging
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from src import history
+from src import history, tech_pick
 from src.email_template import build_html, fit_to_size, total_items
 from src.feeds import load_config
 from src.mailer import get_credentials_from_env, send_html_mail
@@ -147,6 +147,8 @@ def main():
     if briefing.get("weekly_trend") and trend is None:
         logger.warning("월요일이지만 이번 주 흐름 결과(data/trend.json)가 없어 흐름 없이 보냅니다.")
 
+    pick = tech_pick.load() if briefing.get("weekly_trend") else None
+
     now_kst = datetime.now(KST)
     title = "데일리 브리핑 · 이번 주 흐름" if trend else "데일리 브리핑"
     subject = f"[{title}] {now_kst.strftime('%Y-%m-%d')}"
@@ -155,7 +157,7 @@ def main():
     max_bytes = int(float(config.get("settings", {}).get("max_html_kb", 100)) * 1024)
     html_body, final_briefing = fit_to_size(
         briefing,
-        lambda b: build_html(b, title, date_label, enrich, trend, config),
+        lambda b: build_html(b, title, date_label, enrich, trend, config, pick),
         max_bytes,
     )
 
@@ -165,7 +167,7 @@ def main():
 
     def save_records():
         today = date.fromisoformat(briefing["date"])
-        history.save_day(today, final_briefing, enrich)
+        history.save_day(today, final_briefing, enrich, pick)
         if trend:
             history.save_trend(today, trend)
         history.prune(today, int(config.get("settings", {}).get("history_days", 35)))
